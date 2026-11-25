@@ -1,3 +1,7 @@
+## 0.1.3
+
+* Flutter 3.50 compatibility: silence the `package:flutter/material.dart` and `package:flutter/cupertino.dart` deprecations (the `material_ui`/`cupertino_ui` migration would break apps still on the framework's libraries). No behaviour change.
+
 ## 0.1.2
 
 * Homepage and README now link to the package's documentation page on flutterdev.in. No code changes.
